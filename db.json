@@ -1,0 +1,195 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 550
+    },
+    {
+      "id": "2",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 400
+    },
+    {
+      "id": "3",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "price": 500
+    },
+    {
+      "id": "4",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "price": 450
+    },
+    {
+      "id": "5",
+      "title": "Ikigai",
+      "author": "Francesc Miralles",
+      "price": 480
+    },
+    {
+      "id": "6",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "price": 650
+    },
+    {
+      "id": "7",
+      "title": "Zero to One",
+      "author": "Peter Thiel",
+      "price": 600
+    },
+    {
+      "id": "8",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "price": 550
+    },
+    {
+      "id": "9",
+      "title": "Can't Hurt Me",
+      "author": "David Goggins",
+      "price": 700
+    },
+    {
+      "id": "10",
+      "title": "The Power of Habit",
+      "author": "Charles Duhigg",
+      "price": 500
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "price": 500,
+      "id": "d90W-lFRIwo"
+    }
+  ],
+  "shoes": [
+    {
+      "id": "1",
+      "brand": "Nike",
+      "model": "Air Max",
+      "price": 8500
+    },
+    {
+      "id": "2",
+      "brand": "Adidas",
+      "model": "Ultraboost",
+      "price": 9000
+    },
+    {
+      "id": "3",
+      "brand": "Puma",
+      "model": "RS-X",
+      "price": 6500
+    },
+    {
+      "id": "4",
+      "brand": "Reebok",
+      "model": "Classic",
+      "price": 5000
+    },
+    {
+      "id": "5",
+      "brand": "Skechers",
+      "model": "Go Walk",
+      "price": 6000
+    },
+    {
+      "id": "6",
+      "brand": "Woodland",
+      "model": "Leather Boot",
+      "price": 7000
+    },
+    {
+      "id": "7",
+      "brand": "Bata",
+      "model": "Power",
+      "price": 2500
+    },
+    {
+      "id": "8",
+      "brand": "Campus",
+      "model": "Runner",
+      "price": 1800
+    },
+    {
+      "id": "9",
+      "brand": "ASICS",
+      "model": "Gel Kayano",
+      "price": 12000
+    },
+    {
+      "id": "10",
+      "brand": "New Balance",
+      "model": "574",
+      "price": 8000
+    }
+  ],
+  "watches": [
+    {
+      "id": "1",
+      "brand": "Titan",
+      "model": "Neo",
+      "price": 3500
+    },
+    {
+      "id": "2",
+      "brand": "Fastrack",
+      "model": "Reflex",
+      "price": 2500
+    },
+    {
+      "id": "3",
+      "brand": "Casio",
+      "model": "G-Shock",
+      "price": 8500
+    },
+    {
+      "id": "4",
+      "brand": "Timex",
+      "model": "Expedition",
+      "price": 4500
+    },
+    {
+      "id": "5",
+      "brand": "Fossil",
+      "model": "Grant",
+      "price": 9500
+    },
+    {
+      "id": "6",
+      "brand": "Rolex",
+      "model": "Datejust",
+      "price": 750000
+    },
+    {
+      "id": "7",
+      "brand": "Apple",
+      "model": "Watch Series 10",
+      "price": 50000
+    },
+    {
+      "id": "8",
+      "brand": "Samsung",
+      "model": "Galaxy Watch 7",
+      "price": 32000
+    },
+    {
+      "id": "9",
+      "brand": "Noise",
+      "model": "ColorFit",
+      "price": 3000
+    },
+    {
+      "id": "10",
+      "brand": "Boat",
+      "model": "Wave Sigma",
+      "price": 2500
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
